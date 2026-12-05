@@ -1,0 +1,176 @@
+
+/* =================================
+   TABLET RESPONSIVENESS
+================================= */
+
+@media screen and (max-width: 768px) {
+
+    .navbar {
+        padding: 22px 6%;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .nav-button {
+        padding: 11px 15px;
+        font-size: 11px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding: 65px 6%;
+        gap: 60px;
+    }
+
+    .hero-content h2 {
+        font-size: clamp(55px, 10vw, 75px);
+    }
+
+    .hero-visual {
+        justify-self: center;
+        max-width: 500px;
+        width: 90%;
+    }
+
+}
+
+/* =================================
+   MOBILE RESPONSIVENESS
+================================= */
+
+@media screen and (max-width: 480px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .logo {
+        font-size: 25px;
+    }
+
+    .nav-links {
+        order: 3;
+        width: 100%;
+        justify-content: space-between;
+        gap: 10px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .nav-button {
+        padding: 10px 14px;
+    }
+
+    .hero {
+        padding: 55px 6%;
+        gap: 50px;
+    }
+
+    .hero-content h2 {
+        font-size: 55px;
+        letter-spacing: -3px;
+    }
+
+    .hero-description {
+        font-size: 14px;
+    }
+
+    .hero-buttons {
+        align-items: flex-start;
+    }
+
+    .primary-button,
+    .secondary-button {
+        padding: 13px 16px;
+        font-size: 11px;
+    }
+
+    .visual-artwork {
+        min-height: 300px;
+    }
+
+    .visual-artwork h3 {
+        font-size: 65px;
+    }
+
+    .art-circle {
+        width: 180px;
+        height: 180px;
+    }
+
+    .floating-text {
+        left: -10px;
+        font-size: 8px;
+    }
+
+}
+
+/* =================================
+   ABOUT SECTION RESPONSIVENESS
+================================= */
+
+@media screen and (max-width: 768px) {
+    .about-section {
+        padding: 90px 6%;
+    }
+
+    .about-container {
+        grid-template-columns: 1fr;
+        gap: 60px;
+    }
+
+    .about-content h2 {
+        font-size: clamp(55px, 10vw, 75px);
+    }
+
+    .about-details {
+        padding: 35px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .about-section {
+        padding: 75px 6%;
+    }
+
+    .about-container {
+        gap: 45px;
+    }
+
+    .about-content h2 {
+        font-size: 55px;
+        letter-spacing: -3px;
+    }
+
+    .about-description {
+        font-size: 14px;
+    }
+
+    .about-details {
+        padding: 25px;
+    }
+
+    .experience-box h3 {
+        font-size: 80px;
+    }
+
+    .speciality-list span,
+    .tool-list span {
+        font-size: 11px;
+        padding: 10px 13px;
+    }
+
+    .about-decoration {
+        font-size: 80px;
+        right: -15px;
+    }
+}

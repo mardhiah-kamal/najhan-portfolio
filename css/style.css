@@ -1,0 +1,462 @@
+
+/* =================================
+   1. GLOBAL SETTINGS
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F8F5EF;
+    color: #202020;
+}
+
+/* =================================
+   2. NAVIGATION BAR
+================================= */
+
+.navbar {
+    width: 100%;
+    padding: 25px 8%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Logo */
+
+.logo {
+    font-size: 28px;
+    font-weight: 900;
+    letter-spacing: -1.5px;
+    text-decoration: none;
+    color: #202020;
+}
+
+.logo span {
+    color: #F15A29;
+}
+
+/* Navigation links */
+
+.nav-links {
+    display: flex;
+    gap: 35px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #202020;
+    font-size: 14px;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #F15A29;
+}
+
+/* Contact button */
+
+.nav-button {
+    background-color: #202020;
+    color: #FFFFFF;
+    padding: 13px 22px;
+    border-radius: 50px;
+
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+
+    transition: all 0.3s ease;
+}
+
+.nav-button:hover {
+    background-color: #F15A29;
+    transform: translateY(-2px);
+}
+
+/* =================================
+   3. HERO SECTION
+================================= */
+
+.hero {
+    min-height: 80vh;
+    padding: 70px 8%;
+
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+    gap: 50px;
+}
+
+.hero-label {
+    color: #F15A29;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+.hero p:first-child {
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    color: #E85D2A;
+    margin-bottom: 25px;
+}
+
+.hero-content h2 {
+    font-size: clamp(55px, 6.5vw, 90px);
+    line-height: 0.95;
+    letter-spacing: -5px;
+    font-weight: 900;
+    margin-bottom: 25px;
+}
+
+.hero-content h2 span {
+    color: #F15A29;
+}
+
+.hero-description {
+    max-width: 420px;
+    color: #666666;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+/* BUTTONS */
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.primary-button, .secondary-button {
+    padding: 15px 22px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    transition: all 0.3s ease;
+}
+
+.primary-button {
+    background-color: #F15A29;
+    color: #FFFFFF;
+}
+
+.primary-button:hover {
+    background-color: #202020;
+    transform: translateY(-2px);
+}
+
+.secondary-button {
+    color: #202020;
+    border: 1px solid #202020;
+}
+
+.secondary-button:hover {
+    background-color: #202020;
+    color: #FFFFFF;
+}
+
+/* RIGHT VISUAL */
+
+.hero-visual {
+    position: relative;
+    width: 100%;
+    max-width: 480px;
+    justify-self: end
+}
+
+.visual-card {
+    background-color: #202020;
+    padding: 18px;
+    border-radius: 12px;
+    transform: rotate(2deg);
+}
+
+.visual-top, .visual-bottom {
+    display: flex;
+    justify-content: space-between;
+    color: #FFFFFF;
+    font-size: 9px;
+    letter-spacing: 1px;
+    padding: 8px 2px;
+}
+
+.visual-artwork {
+    position: relative;
+    min-height: 390px;
+    background-color: #F15A29;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.visual-artwork h3 {
+    position: relative;
+    z-index: 2;
+    color: #202020;
+    font-size: clamp(65px, 7vw, 95px);
+    font-weight: 900;
+    line-height: 0.8;
+    letter-spacing: -6px;
+    text-align: center;
+    transform: rotate(-8deg);
+}
+
+.art-circle {
+    position: absolute;
+    width: 250px;
+    height: 250px;
+    background-color: #D7F36B;
+    border-radius: 50%;
+    top: -70px;
+    right: -50px;
+}
+
+.art-star {
+    position: absolute;
+    color: #F8F5EF;
+    font-size: 75px;
+    bottom: 35px;
+    right: 25px;
+}
+
+.art-caption {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    color: #202020;
+    font-size: 9px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.floating-text {
+    position: absolute;
+    bottom: -30px;
+    left: -25px;
+    background-color: #D7F36B;
+    padding: 14px 20px;
+    border-radius: 50px;
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    transform: rotate(-5deg);
+}
+
+/* =================================
+   5. ABOUT SECTION
+================================= */
+
+.about-section {
+    position: relative;
+    background-color: #202020;
+    color: #F8F5EF;
+    padding: 120px 8%;
+    overflow: hidden;
+}
+
+.about-container {
+    max-width: 1300px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 100px;
+    align-items: center;
+}
+
+/* LEFT CONTENT */
+
+.about-label {
+    color: #F15A29;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+.about-content h2 {
+    font-size: clamp(55px, 6vw, 85px);
+    line-height: 0.95;
+    letter-spacing: -5px;
+    font-weight: 900;
+    margin-bottom: 35px;
+}
+
+.about-content h2 span {
+    color: #F15A29;
+}
+
+.about-description {
+    max-width: 500px;
+    color: #BDBDBD;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 35px;
+}
+
+.about-link {
+    display: inline-block;
+    color: #D7F36B;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    border-bottom: 1px solid #D7F36B;
+    padding-bottom: 8px;
+    transition: all 0.3s ease;
+}
+
+.about-link:hover {
+    color: #F15A29;
+    border-color: #F15A29;
+    transform: translateX(5px);
+}
+
+/* RIGHT CONTENT */
+
+.about-details {
+    position: relative;
+    background-color: #292929;
+    padding: 45px;
+    border-radius: 8px;
+}
+
+.experience-box h3 {
+    font-size: 100px;
+    font-weight: 900;
+    line-height: 1;
+    letter-spacing: -7px;
+}
+
+.experience-box h3 span {
+    color: #F15A29;
+}
+
+.experience-box p {
+    color: #D7f36B;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-top: 10px;
+}
+
+.about-divider {
+    height: 1px;
+    background-color: #444444;
+    margin: 30px 0;
+}
+
+.details-label {
+    color: #888888;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.speciality-list, .tool-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.speciality-list span, .tool-list span {
+    border: 1px solid #555555;
+    color: #F8F5EF;
+    padding: 11px 15px;
+    border-radius: 30px;
+    font-size: 12px;
+    transition: all 0.3s ease;
+}
+
+.speciality-list span:hover,
+.tool-list span:hover {
+    background-color: #F15A29;
+    border-color: #F15A29;
+    color: #FFFFFF;
+}
+
+.about-decoration {
+    position: absolute;
+    right: -25px;
+    bottom: -55px;
+    color: #D7F36B;
+    font-size: 110px;
+    transform: rotate(15deg);
+    pointer-events: none;
+}
+
+/* =================================
+   5. FOOTER
+================================= */
+
+footer {
+    padding: 25px 8%;
+    background-color: #202020;
+    color: #F8F5EF;
+    font-size: 13px;
+}
+
+
+/* =================================
+   SCROLL ANIMATIONS
+================================= */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(70px);
+    transition:
+        opacity 1.4s ease,
+        transform 1.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Smooth scrolling */
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Respect accessibility preferences */
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+}
+
+.test-section {
+    min-height: 100vh;
+    padding: 100px 8%;
+    background-color: #202020;
+    color: #FFFFFF;
+}
+
+.test-section h2 {
+    font-size: clamp(40px, 7vw, 80px);
+}
